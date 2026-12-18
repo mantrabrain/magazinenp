@@ -76,7 +76,7 @@ if (!class_exists('MagazineNP_Widget_Validation')) {
                     $updated_value = sanitize_text_field($field_value);
                     break;
                 case 'checkbox':
-                    $updated_value = (boolean)($field_value);
+                    $updated_value = (bool)($field_value);
                     break;
                 case 'radio':
                     $choices = isset($widget_field['choices']) ? array_keys($widget_field['choices']) : array();
@@ -113,7 +113,7 @@ if (!class_exists('MagazineNP_Widget_Validation')) {
                     $updated_value = esc_url_raw($field_value);
                     break;
                 case 'select':
-                    $is_multiple = isset($widget_field['is_multiple']) && (boolean)$widget_field['is_multiple'] ? true : false;
+                    $is_multiple = isset($widget_field['is_multiple']) && (bool)$widget_field['is_multiple'] ? true : false;
 
                     if ($is_multiple) {
 
@@ -128,7 +128,7 @@ if (!class_exists('MagazineNP_Widget_Validation')) {
                     break;
                 case 'dropdown_categories':
 
-                    $is_multiple = isset($widget_field['args']) && isset($widget_field['args']['multiple']) ? (boolean)($widget_field['args']['multiple']) : false;
+                    $is_multiple = isset($widget_field['args']) && isset($widget_field['args']['multiple']) ? (bool)($widget_field['args']['multiple']) : false;
 
                     if ($is_multiple) {
 

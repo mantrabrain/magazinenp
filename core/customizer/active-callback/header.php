@@ -8,7 +8,7 @@ if (!function_exists('magazinenp_is_ticker_enabled')) {
 
 		$ticker = isset($header_ordering['news_ticker']) ? $header_ordering['news_ticker'] : array();
 
-		$has_disabled = isset($ticker['disable']) ? (boolean)$ticker['disable'] : false;
+		$has_disabled = isset($ticker['disable']) ? (bool)$ticker['disable'] : false;
 
 		if (!$has_disabled) {
 			return true;

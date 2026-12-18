@@ -46,7 +46,6 @@ class MagazineNP_About
 			add_action('magazinenp_about_sidebar', array(self::$_instance, 'box_documentation'), 30);
 
 			add_action('admin_notices', array(self::$_instance, 'admin_notice'));
-			add_action('admin_init', array(self::$_instance, 'admin_init'));
 
 
 			add_action('wp_ajax_magazinenp_getting_started', array(self::$_instance, 'getting_started'));
@@ -381,23 +380,6 @@ class MagazineNP_About
 		</div>
 		<?php
 		do_action('magazinenp_about_changelog_after');
-	}
-
-	function admin_init()
-	{
-		// Action for copy options.
-		if (isset($_POST['copy_from']) && isset($_POST['copy_to'])) {
-			$from = sanitize_text_field($_POST['copy_from']);
-			$to = sanitize_text_field($_POST['copy_to']);
-			if ($from && $to) {
-				$mods = get_option('theme_mods_' . $from);
-				update_option('theme_mods_' . $to, $mods);
-				$url = wp_unslash($_SERVER['REQUEST_URI']);
-				$url = add_query_arg(array('copied' => 1), $url);
-				wp_redirect($url);
-				die();
-			}
-		}
 	}
 
 

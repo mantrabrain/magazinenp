@@ -84,9 +84,9 @@ class MagazineNP_Grid_Post_Widget extends MagazineNP_Widget_Base
 
         $layout = isset($instance['layout']) ? $instance['layout'] : 'layout1';
 
-        $hide_category = isset($instance['hide_category']) ? (boolean)$instance['hide_category'] : false;
+        $hide_category = isset($instance['hide_category']) ? (bool)$instance['hide_category'] : false;
 
-        $hide_post_meta = isset($instance['hide_post_meta']) ? (boolean)$instance['hide_post_meta'] : false;
+        $hide_post_meta = isset($instance['hide_post_meta']) ? (bool)$instance['hide_post_meta'] : false;
 
         $mnp_query_args= array();
 

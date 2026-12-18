@@ -19,7 +19,7 @@
 
     foreach ($content_order as $order_key => $order_args) {
 
-        $is_disable = isset($order_args['disable']) ? (boolean)$order_args['disable'] : false;
+        $is_disable = isset($order_args['disable']) ? (bool)$order_args['disable'] : false;
         if (!$is_disable) {
             switch ($order_key) {
                 case "post_title":

@@ -1,4 +1,9 @@
 == Changelog ==
+= 1.2.13 |  2026/12/18 =
+- Security - Removed an unused theme-settings copy handler that let any logged-in user overwrite theme_mods options without a capability or nonce check. Thanks to Tran Do Duy Quang for the responsible disclosure.
+- Update - Compatibility with PHP 8.5 and 8.6: replaced the deprecated (boolean) cast with (bool).
+- Update - Tested up to WordPress 7.2 and on PHP 7.4 through 8.6; minimum PHP raised to 7.4, matching WordPress 7.x.
+
 = 1.2.12 |  2026/08/23 =
 - Update - Tested and verified against WordPress 7.1
 - Update - Added the "Requires at least" header to style.css

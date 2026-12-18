@@ -16,7 +16,7 @@ class MagazineNP_Customizer_Control_Radio extends WP_Customize_Control
 
         parent::__construct($manager, $id, $args);
 
-        $this->has_images = isset($args['has_images']) ? (boolean)($args['has_images']) : false;
+        $this->has_images = isset($args['has_images']) ? (bool)($args['has_images']) : false;
     }
 
     public function enqueue()

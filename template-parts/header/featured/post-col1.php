@@ -31,13 +31,13 @@ $magazinenp_post_col_1_data = new WP_Query($post_col_1_post_args); ?>
                            class="mnp-post-image" <?php if (has_post_thumbnail()) { ?> style="background-image: url('<?php echo esc_url(get_the_post_thumbnail_url(get_the_ID(), 'full')); ?>');" <?php } ?>></a>
                     </div>
                     <div class="entry-header">
-                        <?php if ((boolean)magazinenp_get_option('show_post_col_1_post_category')) { ?>
+                        <?php if ((bool)magazinenp_get_option('show_post_col_1_post_category')) { ?>
                             <div class="entry-meta category-meta">
                                 <?php magazinenp_category_list(); ?>
                             </div>
                         <?php }
                         the_title('<h2 class="entry-title"><a href="' . esc_url(get_permalink()) . '">', '</a></h2>'); ?>
-                        <?php if ('post' === get_post_type() && (boolean)magazinenp_get_option('show_post_col_1_post_meta')) { ?>
+                        <?php if ('post' === get_post_type() && (bool)magazinenp_get_option('show_post_col_1_post_meta')) { ?>
                             <div class="entry-meta">
                                 <?php magazinenp_posted_on(); ?>
                             </div>

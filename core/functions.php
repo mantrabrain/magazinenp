@@ -453,7 +453,7 @@ if (!function_exists('magazinenp_banner_display')) :
 
 	function magazinenp_banner_display()
 	{
-		$show_banner = (boolean)magazinenp_get_option('show_banner_section');
+		$show_banner = (bool)magazinenp_get_option('show_banner_section');
 
 		if ($show_banner) {
 
@@ -476,7 +476,7 @@ if (!function_exists('magazinenp_post_block_display')) :
 
 	function magazinenp_post_block_display()
 	{
-		$show = (boolean)magazinenp_get_option('show_post_block_section');
+		$show = (bool)magazinenp_get_option('show_post_block_section');
 
 		if ($show) {
 
@@ -500,7 +500,7 @@ if (!function_exists('magazinenp_you_missed_display')) :
 
 	function magazinenp_you_missed_display()
 	{
-		$show = (boolean)magazinenp_get_option('show_you_missed_section');
+		$show = (bool)magazinenp_get_option('show_you_missed_section');
 
 		if ($show) {
 
@@ -779,7 +779,7 @@ if (!function_exists('magazinenp_get_recommanded_plugins')) {
 if (!function_exists('magazinenp_show_page_title')) {
 	function magazinenp_show_page_title()
 	{
-		$status = (boolean)magazinenp_get_option('show_page_title');
+		$status = (bool)magazinenp_get_option('show_page_title');
 
 		return $status ? true : false;
 	}

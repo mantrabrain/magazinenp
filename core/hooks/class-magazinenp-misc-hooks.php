@@ -38,7 +38,7 @@ class MagazineNP_Miscellaneous_Hooks
 		if (is_multi_author()) {
 			$classes[] = 'group-blog';
 		}
-		$home_page = (boolean)magazinenp_get_option('enable_theme_style_homepage');
+		$home_page = (bool)magazinenp_get_option('enable_theme_style_homepage');
 		if ($home_page && (is_home() || is_front_page())) {
 			$classes[] = 'magazinenp-theme-style-home-page';
 		}

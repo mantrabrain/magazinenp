@@ -2,7 +2,7 @@
     <div class="container">
         <div class="row gutter-10">
             <?php
-            $enable_date = (boolean)magazinenp_get_option('show_date_on_topbar');
+            $enable_date = (bool)magazinenp_get_option('show_date_on_topbar');
             if ($enable_date) {
                 ?>
                 <div class="col col-sm mnp-date-section">
@@ -16,7 +16,7 @@
                 </div>
             <?php } ?>
 
-            <?php if ((boolean)magazinenp_get_option('show_social_profile_on_topbar')) {
+            <?php if ((bool)magazinenp_get_option('show_social_profile_on_topbar')) {
 
                 $social_class = magazinenp_get_option('social_profile_style') == 'official' ? 'official' : '';
                 ?>

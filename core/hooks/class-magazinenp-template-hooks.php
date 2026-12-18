@@ -57,7 +57,7 @@ class MagazineNP_Template_Hooks
 
 	public function primary_class($class)
 	{
-		$home_page = (boolean)magazinenp_get_option('enable_theme_style_homepage');
+		$home_page = (bool)magazinenp_get_option('enable_theme_style_homepage');
 		if ($home_page && (is_home() || is_front_page())) {
 			if (is_active_sidebar('magazinenp_front_page_sidebar_section')) {
 				// return 'content-area col-lg-8 order-lg-2';
@@ -123,7 +123,7 @@ class MagazineNP_Template_Hooks
 	function sidebar()
 	{
 
-		$home_page = (boolean)magazinenp_get_option('enable_theme_style_homepage');
+		$home_page = (bool)magazinenp_get_option('enable_theme_style_homepage');
 		if ($home_page && (is_home() || is_front_page())) {
 
 			$this->homepage_sidebar();
@@ -151,7 +151,7 @@ class MagazineNP_Template_Hooks
 
 		$class .= $position == 'left' ? ' order-lg-1' : '';
 
-		$enable_sidebar_sticky = (boolean)magazinenp_get_option('enable_sidebar_sticky');
+		$enable_sidebar_sticky = (bool)magazinenp_get_option('enable_sidebar_sticky');
 
 		$sidebar_inner_class = $enable_sidebar_sticky ? 'no-sticky-sidebar' : 'no-sticky-sidebar';
 
@@ -167,7 +167,7 @@ class MagazineNP_Template_Hooks
 	public function site_content()
 	{
 
-		$home_page = (boolean)magazinenp_get_option('enable_theme_style_homepage');
+		$home_page = (bool)magazinenp_get_option('enable_theme_style_homepage');
 		if ($home_page && (is_home() || is_front_page())) {
 			dynamic_sidebar('magazinenp_front_page_content_section');
 		} else {

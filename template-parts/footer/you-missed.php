@@ -36,7 +36,7 @@ $grid_class = $is_carousel ? 'post-col item' : 'col-sm-6 col-lg-3 post-col';
 									<a href="<?php the_permalink(); ?>" class="mnp-post-image"
 									   style="background-image: url('<?php echo esc_url(get_the_post_thumbnail_url(get_the_ID(), 'full')); ?>');"></a>
 								</div>
-								<?php if ((boolean)magazinenp_get_option('show_you_missed_post_category')) { ?>
+								<?php if ((bool)magazinenp_get_option('show_you_missed_post_category')) { ?>
 
 									<div class="entry-meta category-meta">
 										<?php magazinenp_category_list(); ?>
@@ -45,7 +45,7 @@ $grid_class = $is_carousel ? 'post-col item' : 'col-sm-6 col-lg-3 post-col';
 							</div>
 							<div class="post-content">
 								<?php the_title('<h3 class="entry-title"><a href="' . esc_url(get_permalink()) . '">', '</a></h3>'); ?>
-								<?php if ('post' === get_post_type() && (boolean)magazinenp_get_option('show_you_missed_post_meta')) { ?>
+								<?php if ('post' === get_post_type() && (bool)magazinenp_get_option('show_you_missed_post_meta')) { ?>
 									<div class="entry-meta">
 										<?php magazinenp_posted_on(); ?>
 									</div>

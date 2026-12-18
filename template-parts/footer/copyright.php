@@ -3,7 +3,7 @@
 		<div class="row">
 			<?php
 
-			if ((boolean)magazinenp_get_option('show_social_profile_on_footer')) {
+			if ((bool)magazinenp_get_option('show_social_profile_on_footer')) {
 
 				$social_style = magazinenp_get_option('social_profile_style');
 

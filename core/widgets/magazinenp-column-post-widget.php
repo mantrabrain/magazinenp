@@ -71,8 +71,8 @@ class MagazineNP_Column_Post_Widget extends MagazineNP_Widget_Base
 		$instance = MagazineNP_Widget_Validation::instance()->validate($instance_arg, $this->widget_fields());
 		$widget_title = apply_filters('widget_title', $instance['widget_title'], $instance, $this->id_base);
 		$number = isset($instance['number_of_post']) ? absint($instance['number_of_post']) : 4;
-		$hide_category = isset($instance['hide_category']) ? (boolean)$instance['hide_category'] : false;
-		$hide_post_meta = isset($instance['hide_post_meta']) ? (boolean)$instance['hide_post_meta'] : false;
+		$hide_category = isset($instance['hide_category']) ? (bool)$instance['hide_category'] : false;
+		$hide_post_meta = isset($instance['hide_post_meta']) ? (bool)$instance['hide_post_meta'] : false;
 		$category = isset($instance['category']) ? $instance['category'] : '';
 		$post_from = empty($instance['post_from']) ? '' : $instance['post_from'];
 		$mnp_query_args = array(

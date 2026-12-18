@@ -2,10 +2,10 @@
 Contributors: MantraBrain
 Tags: blog, news, two-columns, left-sidebar, right-sidebar, custom-background, custom-header, custom-logo, custom-menu,  featured-images, footer-widgets, post-formats, sticky-post, theme-options, threaded-comments, translation-ready
 Requires at least: 4.7
-Requires PHP: 5.6
-Tested up to: 7.1
-Version: 1.2.12
-Stable tag: 1.2.12
+Requires PHP: 7.4
+Tested up to: 7.2
+Version: 1.2.13
+Stable tag: 1.2.13
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -113,6 +113,11 @@ Source: No source required, this resources were created by me from scratch -> ( 
 License: [GPLv2](https://www.gnu.org/licenses/gpl-2.0.html
 
 == Changelog ==
+= 1.2.13 |  2026/12/18 =
+- Security - Removed an unused theme-settings copy handler that let any logged-in user overwrite theme_mods options without a capability or nonce check. Thanks to Tran Do Duy Quang for the responsible disclosure.
+- Update - Compatibility with PHP 8.5 and 8.6: replaced the deprecated (boolean) cast with (bool).
+- Update - Tested up to WordPress 7.2 and on PHP 7.4 through 8.6; minimum PHP raised to 7.4, matching WordPress 7.x.
+
 = 1.2.12 |  2026/08/23 =
 - Update - Tested and verified against WordPress 7.1. Every WordPress function the theme calls was cross-checked against the 7.1 codebase; none are deprecated or removed.
 - Update - Added the "Requires at least" header to style.css, which previously only appeared in readme.txt.

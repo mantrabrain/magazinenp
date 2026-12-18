@@ -1,6 +1,6 @@
 <?php
-$bottom_header_sticky_status = (boolean)magazinenp_get_option('bottom_header_sticky_status');
-$bottom_header_border_status = (boolean)magazinenp_get_option('bottom_header_border_status');
+$bottom_header_sticky_status = (bool)magazinenp_get_option('bottom_header_sticky_status');
+$bottom_header_border_status = (bool)magazinenp_get_option('bottom_header_border_status');
 $class = 'mnp-bottom-header navbar navbar-expand-lg d-block';
 
 if ($bottom_header_sticky_status) {
@@ -13,7 +13,7 @@ $class .= $bottom_header_border_status ? '' : ' no-border';
 		<div class="navigation-bar-top">
 			<div class="container">
 				<?php
-				$show_home_icon = (boolean)magazinenp_get_option('bottom_header_show_home_icon');
+				$show_home_icon = (bool)magazinenp_get_option('bottom_header_show_home_icon');
 				if ($show_home_icon) {
 					?>
 					<div class="mnp-home-icon"><a href="<?php echo esc_url(home_url('/')); ?>" rel="home"><i
@@ -25,7 +25,7 @@ $class .= $bottom_header_border_status ? '' : ' no-border';
 						data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false"
 						aria-label="<?php esc_attr_e('Toggle navigation', 'magazinenp'); ?>"></button>
 				<?php
-				$show_search_icon = (boolean)magazinenp_get_option('bottom_header_show_search_icon');
+				$show_search_icon = (bool)magazinenp_get_option('bottom_header_show_search_icon');
 				if ($show_search_icon) {
 					?>
 					<button class="search-toggle"></button>

@@ -103,7 +103,7 @@ if (!function_exists('magazinenp_author_box')):
 		$author_id = $post->post_author;
 		$author_avatar = get_avatar($author_id, '125');
 		$author_nickname = get_the_author_meta('display_name');
-		$show_author_box = (boolean)magazinenp_get_option('show_author_box');
+		$show_author_box = (bool)magazinenp_get_option('show_author_box');
 		if (!$show_author_box) {
 			return;
 		}

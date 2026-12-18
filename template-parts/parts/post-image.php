@@ -4,7 +4,7 @@
         <a title="<?php the_title_attribute(); ?>" href="<?php the_permalink(); ?>" class="mnp-post-image"
            style="background-image: url('<?php echo esc_url(get_the_post_thumbnail_url(get_the_ID(), 'full')); ?>');"></a>
         <?php
-        $show_category_on_blog_archive_page = (boolean)magazinenp_get_option('show_category_on_blog_archive_page');
+        $show_category_on_blog_archive_page = (bool)magazinenp_get_option('show_category_on_blog_archive_page');
         if ($show_category_on_blog_archive_page) {
             MagazineNP_Template_Helper::get_category_meta();
         }

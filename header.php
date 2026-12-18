@@ -31,7 +31,7 @@
 		$header_ordering = magazinenp_header_ordering('header_ordering');
 
 		foreach ($header_ordering as $header_index => $header_args) {
-			$is_disabled = isset($header_args['disable']) ? (boolean)$header_args['disable'] : false;
+			$is_disabled = isset($header_args['disable']) ? (bool)$header_args['disable'] : false;
 			if (!$is_disabled) {
 				switch ($header_index) {
 					case "header_media":

@@ -1,5 +1,5 @@
 <?php
-if ((boolean)magazinenp_get_option('show_related_posts') && is_single() && !is_page()) {
+if ((bool)magazinenp_get_option('show_related_posts') && is_single() && !is_page()) {
 
 	$related_posts_type = magazinenp_get_option('related_posts_type');
 

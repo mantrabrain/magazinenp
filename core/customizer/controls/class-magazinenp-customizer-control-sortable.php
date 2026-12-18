@@ -21,7 +21,7 @@ class MagazineNP_Customizer_Control_Sortable extends WP_Customize_Control
 
         parent::__construct($manager, $id, $args);
 
-        $this->hide_disable_option = isset($args['hide_disable_option']) ? (boolean)($args['hide_disable_option']) : false;
+        $this->hide_disable_option = isset($args['hide_disable_option']) ? (bool)($args['hide_disable_option']) : false;
     }
 
     public function enqueue()
@@ -75,7 +75,7 @@ class MagazineNP_Customizer_Control_Sortable extends WP_Customize_Control
                 <?php foreach ($value_array as $sortable_index => $sortable_value) {
                     $text = isset($defaults[$sortable_index]['title']) ? $defaults[$sortable_index]['title'] : '';
                     if (!empty($text)) {
-                        $data_disable = isset($sortable_value['disable']) ? (boolean)$sortable_value['disable'] : 0;
+                        $data_disable = isset($sortable_value['disable']) ? (bool)$sortable_value['disable'] : 0;
                         ?>
                         <div class="magazinenp-sortable-item" data-disable="<?php echo(absint($data_disable)) ?>"
                              data-item-id="<?php echo esc_attr($sortable_index) ?>">

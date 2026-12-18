@@ -126,7 +126,7 @@ if (!class_exists('MagazineNP_Widget_Base')) {
 							   id="<?php echo esc_attr($this->get_field_id($field_key)); ?>"
 							   name="<?php echo esc_attr($this->get_field_name($field_key)); ?>"
 							   type="checkbox"
-							   value="1" <?php echo (boolean)$value ? 'checked="checked"' : '';
+							   value="1" <?php echo (bool)$value ? 'checked="checked"' : '';
 						echo $extra_attribute_text; ?>/>
 						<label
 							for="<?php echo esc_attr($this->get_field_id($field_key)); ?>"><?php echo esc_html($field['title']); ?>
@@ -188,7 +188,7 @@ if (!class_exists('MagazineNP_Widget_Base')) {
 							:</label>
 						<?php
 						$options = isset($field['options']) ? $field['options'] : array();
-						$is_multi_select = isset($field['is_multiple']) ? (boolean)$field['is_multiple'] : false;
+						$is_multi_select = isset($field['is_multiple']) ? (bool)$field['is_multiple'] : false;
 						if ($is_multi_select) {
 							$extra_attribute_text .= ' multiple="multiple"';
 						}

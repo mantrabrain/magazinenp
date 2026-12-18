@@ -18,11 +18,11 @@ $archive_page_item_class .= ' post-col';
 		<?php
 		MagazineNP_Template_Helper::get_post_image();
 		MagazineNP_Template_Helper::get_entry_header();
-		$show_post_post_meta_on_blog_archive_page = (boolean)magazinenp_get_option('show_post_post_meta_on_blog_archive_page');
+		$show_post_post_meta_on_blog_archive_page = (bool)magazinenp_get_option('show_post_post_meta_on_blog_archive_page');
 		if ($show_post_post_meta_on_blog_archive_page) {
 			MagazineNP_Template_Helper::get_entry_meta();
 		}
-		$show_excerpt_on_blog_archive_page = (boolean)magazinenp_get_option('show_excerpt_on_blog_archive_page');
+		$show_excerpt_on_blog_archive_page = (bool)magazinenp_get_option('show_excerpt_on_blog_archive_page');
 		if ($show_excerpt_on_blog_archive_page) {
 			MagazineNP_Template_Helper::get_entry_content();
 		}

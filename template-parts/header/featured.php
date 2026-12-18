@@ -9,7 +9,7 @@
                 foreach ($magazinenp_banner_ordering as $banner_order_key => $banner_order_args) {
                     $name = '';
                     $featured_wrap_class = '';
-                    $disabled = isset($banner_order_args['disable']) ? (boolean)$banner_order_args['disable'] : false;
+                    $disabled = isset($banner_order_args['disable']) ? (bool)$banner_order_args['disable'] : false;
                     if (!$disabled) {
                         switch ($banner_order_key) {
                             case "slider":

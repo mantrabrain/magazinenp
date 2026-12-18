@@ -12,7 +12,7 @@ $right_sidebar = magazinenp_page_sidebar('magazinenp_right_sidebar');
 if (!is_active_sidebar($right_sidebar)) {
     return;
 }
-$enable_sidebar_sticky = (boolean)magazinenp_get_option('enable_sidebar_sticky');
+$enable_sidebar_sticky = (bool)magazinenp_get_option('enable_sidebar_sticky');
 
 $sidebar_inner_class = $enable_sidebar_sticky ? 'sticky-sidebar' : 'no-sticky-sidebar';
 
