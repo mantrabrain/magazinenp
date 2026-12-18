@@ -17,6 +17,8 @@
 - Fix - News ticker thumbnail URLs are escaped.
 - Fix - The sticky header and sticky sidebar now start on every page load. Before, they could fail to start when the page finished loading before the theme's script ran.
 - Update - Block patterns: post titles use the heading colour (link colour on hover), and the "Post grid with pagination" pattern now lines up like the other patterns, with page numbers styled like the theme's pagination.
+- Fix - The Changelog tab on Appearance → MagazineNP Options reads the bundled changelog directly; on hosts where WordPress asks for FTP details it could fail before.
+- Update - Translation template (languages/magazinenp.pot) regenerated with all new strings.
 
 = 1.2.13 |  2026/12/18 =
 - Security - Removed an unused theme-settings copy handler that let any logged-in user overwrite theme_mods options without a capability or nonce check. Thanks to Tran Do Duy Quang for the responsible disclosure.

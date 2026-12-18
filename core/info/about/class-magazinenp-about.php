@@ -359,12 +359,12 @@ class MagazineNP_About
 
 	function tab_changelog()
 	{
-		global $wp_filesystem;
-		WP_Filesystem();
+		// A file bundled with the theme: read it directly. WP_Filesystem() can need FTP
+		// credentials on some hosts and then leaves $wp_filesystem unset.
 		$file = get_template_directory() . '/changelog.txt';
 		$file_contents = '';
-		if (file_exists($file)) {
-			$file_contents = $wp_filesystem->get_contents($file);
+		if (is_readable($file)) {
+			$file_contents = (string) file_get_contents($file); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents
 		}
 
 		?>

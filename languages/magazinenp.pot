@@ -1,25 +1,127 @@
-# <!=Copyright (C) 2026 MantraBrain
-# This file is distributed under the GNU General Public License v3 or later.=!>
+# Copyright (C) 2026 MantraBrain
+# This file is distributed under the GNU General Public License v3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: MagazineNP 1.2.11\n"
-"Report-Msgid-Bugs-To: mantrabrain@gmail.com\n"
-"POT-Creation-Date: 2026-04-01 10:01:39+00:00\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <EMAIL@ADDRESS>\n"
-"X-Generator: grunt-wp-i18n 1.0.3\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-18T09:31:49+00:00\n"
+"Project-Id-Version: MagazineNP 1.3.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/magazinenp\n"
+"X-Domain: magazinenp\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
-#: comments.php:35
+#. Theme Name of the theme
+#: style.css:2
+#: core/info/about/class-magazinenp-about.php:352
+msgid "MagazineNP"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://mantrabrain.com/themes/magazinenp/"
+msgstr ""
+
+#. Description of the theme
+#: style.css:6
+msgid "MagazineNP is Clean, Elegant, SEO Friendly, Regularly Updated modern WordPress Magazine Theme.  It can be used for Blog, Magazine, news publisher, online news, newsportal  or any kind of news publishing & blogging sites. This is widget based WordPress Theme with clean & elegent feature slider. This theme is compatible with the WordPress default editor Gutenberg and most popular WordPress page builder plugin elementor and ecommerce plugin WooCommerce. It is Right to Left language (RTL) ready theme. Setting up magazine style home page is really easy on MagazineNP theme. Some of the other features: #Widget Based Theme #Easy Homepage setup #Clean Customizer #Live Preview #SEO Ready #RTL Support #WooCommerce Support #Elementor Compatible #Translation Ready #Fully Responsive #Extendible with premium plugin etc. For more details go to https://mantrabrain.com/themes/magazinenp/"
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+#: core/template-functions.php:7
+msgid "MantraBrain"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://mantrabrain.com"
+msgstr ""
+
 #. translators: 1: title.
+#: comments.php:35
+#, php-format
 msgid "One thought on &ldquo;%1$s&rdquo;"
 msgstr ""
 
+#. translators: 1: comment count number, 2: title.
+#: comments.php:41
+#, php-format
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
 #: comments.php:66
 msgid "Comments are closed."
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:35
+msgid "MagazineNP Blue"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:36
+msgid "MagazineNP Navy"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:37
+msgid "MagazineNP Text"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:38
+msgid "MagazineNP Heading"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:39
+msgid "MagazineNP Light Grey"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:40
+msgid "MagazineNP White"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:41
+msgid "MagazineNP Red"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:57
+msgid "Section title"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:58
+msgid "Section title with line"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:59
+msgid "Section title tab"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:62
+msgid "Badges"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:65
+msgid "Card"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:66
+msgid "Text over image"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:69
+msgid "Numbered"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:70
+msgid "Divided"
+msgstr ""
+
+#: core/class-magazinenp-block-editor.php:73
+msgid "Zoom on hover"
 msgstr ""
 
 #: core/class-magazinenp-core.php:63
@@ -38,8 +140,9 @@ msgstr ""
 msgid "Next"
 msgstr ""
 
-#: core/class-magazinenp-loops.php:127
 #. translators: %s: search query.
+#: core/class-magazinenp-loops.php:127
+#, php-format
 msgid "Search Results for: %s"
 msgstr ""
 
@@ -48,18 +151,24 @@ msgid "Oops! That page can&rsquo;t be found."
 msgstr ""
 
 #: core/class-magazinenp-loops.php:146
-msgid ""
-"It looks like nothing was found at this location. May be please check the "
-"URL for typing errors or start a new search to find the page you are "
-"looking for."
+msgid "It looks like nothing was found at this location. May be please check the URL for typing errors or start a new search to find the page you are looking for."
 msgstr ""
 
-#: core/class-magazinenp-promotional-notice.php:153
-msgid "Close"
+#: core/class-magazinenp-promotional-notice.php:89
+#: core/info/about/class-magazinenp-about.php:803
+msgid "MagazineNP Pro"
 msgstr ""
 
-#: core/class-magazinenp-promotional-notice.php:153
-msgid "Skip"
+#: core/class-magazinenp-promotional-notice.php:91
+msgid "Get advanced typography, colors, layout options and premium widgets for your magazine."
+msgstr ""
+
+#: core/class-magazinenp-promotional-notice.php:94
+msgid "Learn about MagazineNP Pro"
+msgstr ""
+
+#: core/class-magazinenp-promotional-notice.php:95
+msgid "Dismiss"
 msgstr ""
 
 #: core/class-magazinenp-widgets.php:18
@@ -138,29 +247,30 @@ msgstr ""
 msgid "off"
 msgstr ""
 
-#: core/customizer/core.php:58
-#: core/customizer/sections/header/popular-tags.php:5 core/functions.php:101
+#: core/customizer/core.php:59
+#: core/customizer/sections/header/popular-tags.php:5
+#: core/functions.php:101
 msgid "Popular Tags"
 msgstr ""
 
-#: core/customizer/core.php:62
+#: core/customizer/core.php:63
 msgid "News Flash"
 msgstr ""
 
-#: core/customizer/core.php:109
+#: core/customizer/core.php:110
 msgid "Popular Stories"
 msgstr ""
 
-#: core/customizer/core.php:130
+#: core/customizer/core.php:131
 #: core/customizer/sections/single-post/related-post.php:5
 msgid "Related Posts"
 msgstr ""
 
-#: core/customizer/core.php:145
+#: core/customizer/core.php:146
 msgid "You Missed"
 msgstr ""
 
-#: core/customizer/core.php:154
+#: core/customizer/core.php:155
 msgid "Copyright &copy; All rights reserved"
 msgstr ""
 
@@ -214,7 +324,8 @@ msgstr ""
 msgid "Date Title"
 msgstr ""
 
-#: core/customizer/sections/base/date.php:46 core/functions.php:205
+#: core/customizer/sections/base/date.php:46
+#: core/functions.php:205
 msgid "Post Title"
 msgstr ""
 
@@ -278,12 +389,20 @@ msgstr ""
 msgid "Full Width "
 msgstr ""
 
+#: core/customizer/sections/base/layouts.php:72
+msgid "Refined styles"
+msgstr ""
+
+#: core/customizer/sections/base/layouts.php:73
+msgid "Block widget titles in the theme style, a theme-coloured search button, and a tidier news ticker on phones."
+msgstr ""
+
 #: core/customizer/sections/base/mnp-cat-color.php:4
 msgid "Category Color"
 msgstr ""
 
 #: core/customizer/sections/base/sidebars.php:5
-#: core/info/about/class-magazinenp-about.php:470
+#: core/info/about/class-magazinenp-about.php:453
 #: core/meta-boxes/class-magazinenp-meta-box-page-settings.php:106
 msgid "Sidebar"
 msgstr ""
@@ -339,6 +458,11 @@ msgstr ""
 msgid "Style 5"
 msgstr ""
 
+#: core/customizer/sections/blog-archive/content.php:4
+#: core/customizer/sections/single-post/content.php:6
+msgid "Content & Metas"
+msgstr ""
+
 #: core/customizer/sections/blog-archive/content/main.php:17
 #: core/customizer/sections/featured/banner/post-col-1.php:83
 #: core/customizer/sections/featured/banner/post-col-2.php:84
@@ -361,9 +485,8 @@ msgstr ""
 msgid "Show Excerpt"
 msgstr ""
 
-#: core/customizer/sections/blog-archive/content.php:4
-#: core/customizer/sections/single-post/content.php:6
-msgid "Content & Metas"
+#: core/customizer/sections/blog-archive/pagination.php:4
+msgid "Pagination"
 msgstr ""
 
 #: core/customizer/sections/blog-archive/pagination/main.php:14
@@ -374,8 +497,8 @@ msgstr ""
 msgid "Numeric"
 msgstr ""
 
-#: core/customizer/sections/blog-archive/pagination.php:4
-msgid "Pagination"
+#: core/customizer/sections/featured/banner.php:4
+msgid "Banner"
 msgstr ""
 
 #: core/customizer/sections/featured/banner/post-col-1.php:18
@@ -465,8 +588,8 @@ msgstr ""
 msgid "Slider Heading"
 msgstr ""
 
-#: core/customizer/sections/featured/banner.php:4
-msgid "Banner"
+#: core/customizer/sections/featured/post-block.php:4
+msgid "Post Block/Popular Stories"
 msgstr ""
 
 #: core/customizer/sections/featured/post-block/settings.php:18
@@ -475,10 +598,6 @@ msgstr ""
 
 #: core/customizer/sections/featured/post-block/settings.php:54
 msgid "Post Block Heading"
-msgstr ""
-
-#: core/customizer/sections/featured/post-block.php:4
-msgid "Post Block/Popular Stories"
 msgstr ""
 
 #: core/customizer/sections/footer/footer.php:9
@@ -495,8 +614,9 @@ msgstr ""
 msgid "Copyright text"
 msgstr ""
 
-#: core/customizer/sections/header/bottom.php:5 core/functions.php:96
-#: core/info/about/class-magazinenp-about.php:450
+#: core/customizer/sections/header/bottom.php:5
+#: core/functions.php:96
+#: core/info/about/class-magazinenp-about.php:433
 msgid "Main Header"
 msgstr ""
 
@@ -516,13 +636,15 @@ msgstr ""
 msgid "Enable/Disable Border"
 msgstr ""
 
-#: core/customizer/sections/header/media.php:4 core/functions.php:79
+#: core/customizer/sections/header/media.php:4
+#: core/functions.php:79
 #: core/theme-update/update-functions.php:27
 msgid "Header Media"
 msgstr ""
 
-#: core/customizer/sections/header/mid.php:5 core/functions.php:91
-#: core/info/about/class-magazinenp-about.php:445
+#: core/customizer/sections/header/mid.php:5
+#: core/functions.php:91
+#: core/info/about/class-magazinenp-about.php:428
 msgid "Mid Bar"
 msgstr ""
 
@@ -548,7 +670,8 @@ msgstr ""
 msgid "Show on all pages"
 msgstr ""
 
-#: core/customizer/sections/header/ticker.php:5 core/functions.php:106
+#: core/customizer/sections/header/ticker.php:5
+#: core/functions.php:106
 msgid "News Ticker"
 msgstr ""
 
@@ -603,8 +726,9 @@ msgstr ""
 msgid "Right"
 msgstr ""
 
-#: core/customizer/sections/header/top.php:5 core/functions.php:85
-#: core/info/about/class-magazinenp-about.php:440
+#: core/customizer/sections/header/top.php:5
+#: core/functions.php:85
+#: core/info/about/class-magazinenp-about.php:423
 msgid "Top Bar"
 msgstr ""
 
@@ -657,14 +781,16 @@ msgid "Related Posts Taxonomy"
 msgstr ""
 
 #: core/customizer/sections/single-post/related-post.php:69
-#: core/functions.php:199 core/widgets/magazinenp-block-post-widget.php:37
+#: core/functions.php:199
+#: core/widgets/magazinenp-block-post-widget.php:37
 #: core/widgets/magazinenp-column-post-widget.php:36
 #: core/widgets/magazinenp-grid-post-widget.php:38
 msgid "Category"
 msgstr ""
 
 #: core/customizer/sections/single-post/related-post.php:70
-#: core/functions.php:220 template-parts/parts/tags-meta.php:3
+#: core/functions.php:220
+#: template-parts/parts/tags-meta.php:3
 msgid "Tags"
 msgstr ""
 
@@ -701,7 +827,7 @@ msgid "Base (Global)"
 msgstr ""
 
 #: core/customizer/sections/theme-blog-archive-options.php:6
-#: core/info/about/class-magazinenp-about.php:455
+#: core/info/about/class-magazinenp-about.php:438
 msgid "Blog/Archive"
 msgstr ""
 
@@ -710,7 +836,7 @@ msgid "Featured Section"
 msgstr ""
 
 #: core/customizer/sections/theme-footer-options.php:6
-#: core/info/about/class-magazinenp-about.php:475
+#: core/info/about/class-magazinenp-about.php:458
 msgid "Footer"
 msgstr ""
 
@@ -728,12 +854,12 @@ msgid "You Missed Section"
 msgstr ""
 
 #: core/customizer/sections/theme-single-page-options.php:6
-#: core/info/about/class-magazinenp-about.php:465
+#: core/info/about/class-magazinenp-about.php:448
 msgid "Single Page"
 msgstr ""
 
 #: core/customizer/sections/theme-single-post-options.php:6
-#: core/info/about/class-magazinenp-about.php:460
+#: core/info/about/class-magazinenp-about.php:443
 msgid "Single Post"
 msgstr ""
 
@@ -769,40 +895,43 @@ msgstr ""
 msgid "Post Content"
 msgstr ""
 
-#: core/functions.php:301 core/functions.php:307 core/functions.php:342
+#: core/functions.php:301
+#: core/functions.php:307
+#: core/functions.php:342
 #: core/functions.php:346
 msgid "ago"
 msgstr ""
 
-#: core/functions.php:571
+#: core/functions.php:576
 msgid "Facebook"
 msgstr ""
 
-#: core/functions.php:577
+#: core/functions.php:582
 msgid "X (Formerly Twitter)"
 msgstr ""
 
-#: core/functions.php:584
+#: core/functions.php:589
 msgid "Linkedin"
 msgstr ""
 
-#: core/functions.php:591
+#: core/functions.php:596
 msgid "Instagram"
 msgstr ""
 
-#: core/functions.php:598
+#: core/functions.php:603
 msgid "Youtube"
 msgstr ""
 
-#: core/functions.php:605
+#: core/functions.php:610
 msgid "Pinterest"
 msgstr ""
 
-#: core/functions.php:612
+#: core/functions.php:617
 msgid "Tiktok"
 msgstr ""
 
-#: core/functions.php:768 core/tgmpa/tgmpa-magazinenp.php:22
+#: core/functions.php:773
+#: core/tgmpa/tgmpa-magazinenp.php:22
 msgid "Mantra Brain Starter Sites"
 msgstr ""
 
@@ -811,9 +940,8 @@ msgid "MagazineNP Options"
 msgstr ""
 
 #: core/info/about/class-magazinenp-about.php:205
-msgid ""
-"Thanks for installing %s. To fully take advantage of the best our theme can "
-"offer, click on get started "
+#, php-format
+msgid "Thanks for installing %s. To fully take advantage of the best our theme can offer, click on get started "
 msgstr ""
 
 #: core/info/about/class-magazinenp-about.php:220
@@ -825,10 +953,12 @@ msgid " plugin"
 msgstr ""
 
 #: core/info/about/class-magazinenp-about.php:226
+#, php-format
 msgid "Clicking on get started will install & activate %s."
 msgstr ""
 
 #: core/info/about/class-magazinenp-about.php:229
+#, php-format
 msgid "Get started with %s"
 msgstr ""
 
@@ -850,181 +980,246 @@ msgstr ""
 msgid "Processing..."
 msgstr ""
 
-#. Theme Name of the plugin/theme
-msgid "MagazineNP"
-msgstr ""
-
-#: core/info/about/class-magazinenp-about.php:410
+#: core/info/about/class-magazinenp-about.php:393
 msgid "Logo & Site Identity"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:415
+#: core/info/about/class-magazinenp-about.php:398
 msgid "Global Layouts"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:420
+#: core/info/about/class-magazinenp-about.php:403
 msgid "Theme Style Home"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:425
+#: core/info/about/class-magazinenp-about.php:408
 msgid "Feature Slider/Banner"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:430
+#: core/info/about/class-magazinenp-about.php:413
 msgid "Title Layouts"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:435
+#: core/info/about/class-magazinenp-about.php:418
 msgid "Global Colors"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:486
+#: core/info/about/class-magazinenp-about.php:469
 msgid "Links to Customizer Settings"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:515
-msgid "Join Mantra Brain Community!"
+#: core/info/about/class-magazinenp-about.php:498
+msgid "Block patterns"
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:499
+msgid "Ready-made sections and three full homepages. In the block editor, click + and open Patterns, then MagazineNP."
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:501
+msgid "New page"
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:505
+msgid "Page templates"
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:506
+msgid "\"Page Builder (Full Width)\" shows only the content between the header and footer. \"Page Builder (Canvas)\" is a blank page with no header or footer. Pick one under Page → Template."
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:510
+msgid "Header and footer in the Site Editor"
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:511
+msgid "Optional. The theme keeps its own header and footer until you save one in the Site Editor."
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:513
+msgid "Open the Site Editor"
 msgstr ""
 
 #: core/info/about/class-magazinenp-about.php:517
-msgid ""
-"Join our facebook community group so that you can post question and help "
-"each other."
+msgid "Elementor"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:519
-msgid "Join our facebook community group"
+#: core/info/about/class-magazinenp-about.php:518
+msgid "Works with Elementor pages. Header, footer, single and archive templates from the Elementor Pro Theme Builder replace the theme's own."
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:532
-#: core/info/about/class-magazinenp-about.php:536
-msgid "MagazineNP Documentation"
+#: core/info/about/class-magazinenp-about.php:525
+msgid "Build with blocks and page builders"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:534
-msgid "MagazineNP theme documentations and tutorial."
+#: core/info/about/class-magazinenp-about.php:552
+msgid "Join Mantra Brain Community!"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:553
-msgid "Demo Import"
+#: core/info/about/class-magazinenp-about.php:554
+msgid "Join our facebook community group so that you can post question and help each other."
 msgstr ""
 
 #: core/info/about/class-magazinenp-about.php:556
-msgid ""
-"<strong>Mantra Brain Starter Sites</strong> is free WordPress plugin from "
-"which you can import ready made site within few clicks."
+msgid "Join our facebook community group"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:583
-msgid "View Site Library / Install Demo"
+#: core/info/about/class-magazinenp-about.php:569
+#: core/info/about/class-magazinenp-about.php:573
+msgid "MagazineNP Documentation"
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:571
+msgid "MagazineNP theme documentations and tutorial."
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:590
+msgid "Demo Import"
 msgstr ""
 
 #: core/info/about/class-magazinenp-about.php:593
+msgid "<strong>Mantra Brain Starter Sites</strong> is free WordPress plugin from which you can import ready made site within few clicks."
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:620
+msgid "View Site Library / Install Demo"
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:630
 msgid "Go to MagazineNP Options"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:603
+#: core/info/about/class-magazinenp-about.php:640
 msgid "Install Importer Plugin"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:628
+#: core/info/about/class-magazinenp-about.php:665
 msgid "Active Now"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:645
+#: core/info/about/class-magazinenp-about.php:682
 msgid "Details"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:697
+#: core/info/about/class-magazinenp-about.php:734
+msgid "14 magazine modules"
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:735
+msgid "Post grids and lists, hero, mosaic, slider, news ticker, breaking news, category tabs and boxes, trending, video gallery, authors, ads and newsletter. Each works as a block, in Elementor and as a shortcode."
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:739
+msgid "Dark mode, reading progress and view counts"
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:740
+msgid "A dark mode switch for visitors, a reading progress bar, and \"most viewed\" posts."
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:744
+msgid "Ad slots and sponsored posts"
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:745
+msgid "Ads in the header, inside articles and above the footer; a sponsored label and rel=\"sponsored\" links."
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:749
 msgid "Advanced Typography Customization"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:698
+#: core/info/about/class-magazinenp-about.php:750
 msgid "Gives you creative control on typography for whole website."
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:702
+#: core/info/about/class-magazinenp-about.php:754
 msgid "Advanced Color Customization"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:703
+#: core/info/about/class-magazinenp-about.php:755
 msgid "Advance color customization options."
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:707
+#: core/info/about/class-magazinenp-about.php:759
 msgid "Advanced Breadcrumb"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:708
+#: core/info/about/class-magazinenp-about.php:760
 msgid "Change breadcrumb background image etc."
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:712
+#: core/info/about/class-magazinenp-about.php:764
 msgid "Mid Bar Layout ( Header Layout )"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:713
+#: core/info/about/class-magazinenp-about.php:765
 msgid "Different type of header"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:716
+#: core/info/about/class-magazinenp-about.php:768
 msgid "Archive Page Layout"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:717
+#: core/info/about/class-magazinenp-about.php:769
 msgid "Layout for archive page."
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:721
+#: core/info/about/class-magazinenp-about.php:773
 msgid "Advanced Post Widget ( Post Master Widget)"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:722
+#: core/info/about/class-magazinenp-about.php:774
 msgid "Most Advance Post Widget"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:726
+#: core/info/about/class-magazinenp-about.php:778
 msgid "Two full width sidebars"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:727
+#: core/info/about/class-magazinenp-about.php:779
 msgid "Full width sidebars before and after home page content area."
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:731
+#: core/info/about/class-magazinenp-about.php:783
 msgid "Footer Credit Link"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:732
+#: core/info/about/class-magazinenp-about.php:784
 msgid "You can change or remove footer credit link."
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:736
+#: core/info/about/class-magazinenp-about.php:788
 msgid "Footer Widget Area Column"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:737
+#: core/info/about/class-magazinenp-about.php:789
 msgid "You can customize footer widget area column"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:741
+#: core/info/about/class-magazinenp-about.php:793
 msgid "Premium Support"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:742
+#: core/info/about/class-magazinenp-about.php:794
 msgid "Premium support"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:751
-msgid "MagazineNP Pro"
-msgstr ""
-
-#: core/info/about/class-magazinenp-about.php:757
+#: core/info/about/class-magazinenp-about.php:809
 msgid "Upgrade Now &rarr;"
 msgstr ""
 
-#: core/info/about/class-magazinenp-about.php:762
-msgid "Thank you for using MagazineNP Pro"
+#: core/info/about/class-magazinenp-about.php:812
+#: core/tgmpa/class-tgm-plugin-activation.php:2371
+msgid "Active"
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:819
+msgid "Thank you for using MagazineNP Pro. Switch on its site features in the Customizer; find the modules in the block inserter (also in block-based widget areas) and in the Elementor panel."
+msgstr ""
+
+#: core/info/about/class-magazinenp-about.php:820
+msgid "Pro features in the Customizer"
 msgstr ""
 
 #: core/info/customizer/section-pro.php:27
@@ -1057,12 +1252,185 @@ msgstr ""
 msgid "MagazineNP Page Settings"
 msgstr ""
 
-#: core/template-functions.php:6
-msgid "Theme by %s"
+#: core/patterns/class-magazinenp-patterns.php:21
+msgid "MagazineNP: Sections"
 msgstr ""
 
-#. Author of the plugin/theme
-msgid "MantraBrain"
+#: core/patterns/class-magazinenp-patterns.php:22
+msgid "MagazineNP: Homepages"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:23
+msgid "MagazineNP: Header & Footer"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:40
+msgid "Hero post with grid"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:41
+msgid "News in three columns"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:41
+#: core/patterns/class-magazinenp-patterns.php:67
+msgid "Latest News"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:42
+msgid "News in four columns"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:42
+msgid "Editor's Picks"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:43
+msgid "Posts with text over images"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:43
+#: core/patterns/class-magazinenp-patterns.php:68
+msgid "Featured"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:44
+msgid "Big post with a list"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:45
+msgid "Post list with thumbnails"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:45
+msgid "More Stories"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:46
+msgid "Numbered popular list"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:46
+msgid "Most Read"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:47
+msgid "Category row"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:48
+msgid "Cards with excerpt"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:48
+msgid "In Depth"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:49
+msgid "Dark section"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:50
+msgid "Breaking news bar"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:51
+msgid "Newsletter call to action"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:52
+msgid "Advertisement space"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:53
+msgid "Post grid with pagination"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:67
+msgid "Homepage: News"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:68
+msgid "Homepage: Lifestyle"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:68
+msgid "Latest Stories"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:69
+msgid "Homepage: Tech"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:69
+#: core/patterns/class-magazinenp-patterns.php:372
+msgid "Latest"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:81
+msgid "Magazine header"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:87
+msgid "Magazine footer"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:189
+msgid "No posts found."
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:293
+msgid "Top Stories"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:304
+msgid "Category Name"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:315
+msgid "Don't Miss"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:321
+msgid "Breaking"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:329
+msgid "Subscribe"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:330
+msgid "Get the best stories in your inbox"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:330
+msgid "One email a week with the stories you should not miss. No spam."
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:336
+msgid "Advertisement"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:361
+#: searchform.php:10
+#: searchform.php:12
+#: searchform.php:14
+msgid "Search"
+msgstr ""
+
+#: core/patterns/class-magazinenp-patterns.php:373
+msgid "Categories"
+msgstr ""
+
+#. translators: %s: WordPress.
+#: core/patterns/class-magazinenp-patterns.php:376
+#, php-format
+msgid "Proudly powered by %s"
+msgstr ""
+
+#: core/template-functions.php:6
+#, php-format
+msgid "Theme by %s"
 msgstr ""
 
 #: core/tgmpa/class-tgm-plugin-activation.php:328
@@ -1075,15 +1443,17 @@ msgstr ""
 msgid "Install Plugins"
 msgstr ""
 
+#. translators: %s: plugin name.
 #: core/tgmpa/class-tgm-plugin-activation.php:331
 #: core/tgmpa/tgmpa-magazinenp.php:50
-#. translators: %s: plugin name.
+#, php-format
 msgid "Installing Plugin: %s"
 msgstr ""
 
+#. translators: %s: plugin name.
 #: core/tgmpa/class-tgm-plugin-activation.php:333
 #: core/tgmpa/tgmpa-magazinenp.php:52
-#. translators: %s: plugin name.
+#, php-format
 msgid "Updating Plugin: %s"
 msgstr ""
 
@@ -1092,9 +1462,62 @@ msgstr ""
 msgid "Something went wrong with the plugin API."
 msgstr ""
 
+#. translators: 1: plugin name(s).
+#: core/tgmpa/class-tgm-plugin-activation.php:335
+#: core/tgmpa/tgmpa-magazinenp.php:55
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: core/tgmpa/class-tgm-plugin-activation.php:341
+#: core/tgmpa/tgmpa-magazinenp.php:61
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: core/tgmpa/class-tgm-plugin-activation.php:347
+#: core/tgmpa/tgmpa-magazinenp.php:67
+#, php-format
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: core/tgmpa/class-tgm-plugin-activation.php:353
+#: core/tgmpa/tgmpa-magazinenp.php:73
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: core/tgmpa/class-tgm-plugin-activation.php:359
+#: core/tgmpa/tgmpa-magazinenp.php:79
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: core/tgmpa/class-tgm-plugin-activation.php:365
+#: core/tgmpa/tgmpa-magazinenp.php:85
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
 #: core/tgmpa/class-tgm-plugin-activation.php:371
 #: core/tgmpa/tgmpa-magazinenp.php:90
-#. translators: 1: plugin name(s).
 msgid "Begin installing plugin"
 msgid_plural "Begin installing plugins"
 msgstr[0] ""
@@ -1136,25 +1559,28 @@ msgstr ""
 #: core/tgmpa/class-tgm-plugin-activation.php:3010
 #: core/tgmpa/tgmpa-magazinenp.php:107
 msgid "The following plugin was activated successfully:"
-msgstr ""
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
 
+#. translators: 1: plugin name.
 #: core/tgmpa/class-tgm-plugin-activation.php:391
 #: core/tgmpa/tgmpa-magazinenp.php:109
-#. translators: 1: plugin name.
+#, php-format
 msgid "No action taken. Plugin %1$s was already active."
 msgstr ""
 
+#. translators: 1: plugin name.
 #: core/tgmpa/class-tgm-plugin-activation.php:393
 #: core/tgmpa/tgmpa-magazinenp.php:111
-#. translators: 1: plugin name.
-msgid ""
-"Plugin not activated. A higher version of %s is needed for this theme. "
-"Please update the plugin."
+#, php-format
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
 msgstr ""
 
+#. translators: 1: dashboard link.
 #: core/tgmpa/class-tgm-plugin-activation.php:395
 #: core/tgmpa/tgmpa-magazinenp.php:113
-#. translators: 1: dashboard link.
+#, php-format
 msgid "All plugins installed and activated successfully. %1$s"
 msgstr ""
 
@@ -1165,9 +1591,7 @@ msgstr ""
 
 #: core/tgmpa/class-tgm-plugin-activation.php:397
 #: core/tgmpa/tgmpa-magazinenp.php:115
-msgid ""
-"There are one or more required or recommended plugins to install, update or "
-"activate."
+msgid "There are one or more required or recommended plugins to install, update or activate."
 msgstr ""
 
 #: core/tgmpa/class-tgm-plugin-activation.php:398
@@ -1184,26 +1608,27 @@ msgid "Update Required"
 msgstr ""
 
 #: core/tgmpa/class-tgm-plugin-activation.php:944
-msgid ""
-"The remote plugin package does not contain a folder with the desired slug "
-"and renaming did not work."
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
 msgstr ""
 
 #: core/tgmpa/class-tgm-plugin-activation.php:944
 #: core/tgmpa/class-tgm-plugin-activation.php:950
-msgid ""
-"Please contact the plugin provider and ask them to package their plugin "
-"according to the WordPress guidelines."
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
 msgstr ""
 
 #: core/tgmpa/class-tgm-plugin-activation.php:950
-msgid ""
-"The remote plugin package consists of more than one file, but the files are "
-"not packaged in a folder."
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
 msgstr ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:2025
+#: core/tgmpa/class-tgm-plugin-activation.php:1138
+#: core/tgmpa/class-tgm-plugin-activation.php:3006
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
 #. translators: %s: version number
+#: core/tgmpa/class-tgm-plugin-activation.php:2025
+#, php-format
 msgid "TGMPA v%s"
 msgstr ""
 
@@ -1235,10 +1660,6 @@ msgstr ""
 msgid "Installed But Not Activated"
 msgstr ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:2371
-msgid "Active"
-msgstr ""
-
 #: core/tgmpa/class-tgm-plugin-activation.php:2377
 msgid "Required Update not Available"
 msgstr ""
@@ -1251,26 +1672,50 @@ msgstr ""
 msgid "Update recommended"
 msgstr ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:2443
+#. translators: 1: install status, 2: update status
+#: core/tgmpa/class-tgm-plugin-activation.php:2392
+#, php-format
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
 #. translators: 1: number of plugins.
+#: core/tgmpa/class-tgm-plugin-activation.php:2439
+#, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: core/tgmpa/class-tgm-plugin-activation.php:2443
+#, php-format
 msgid "To Install <span class=\"count\">(%s)</span>"
 msgid_plural "To Install <span class=\"count\">(%s)</span>"
 msgstr[0] ""
 msgstr[1] ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:2447
 #. translators: 1: number of plugins.
+#: core/tgmpa/class-tgm-plugin-activation.php:2447
+#, php-format
 msgid "Update Available <span class=\"count\">(%s)</span>"
 msgid_plural "Update Available <span class=\"count\">(%s)</span>"
 msgstr[0] ""
 msgstr[1] ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:2451
 #. translators: 1: number of plugins.
+#: core/tgmpa/class-tgm-plugin-activation.php:2451
+#, php-format
 msgid "To Activate <span class=\"count\">(%s)</span>"
 msgid_plural "To Activate <span class=\"count\">(%s)</span>"
 msgstr[0] ""
 msgstr[1] ""
+
+#: core/tgmpa/class-tgm-plugin-activation.php:2537
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
 
 #: core/tgmpa/class-tgm-plugin-activation.php:2545
 msgid "Installed version:"
@@ -1308,18 +1753,21 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:2659
 #. translators: %2$s: plugin name in screen reader markup
+#: core/tgmpa/class-tgm-plugin-activation.php:2659
+#, php-format
 msgid "Install %2$s"
 msgstr ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:2664
 #. translators: %2$s: plugin name in screen reader markup
+#: core/tgmpa/class-tgm-plugin-activation.php:2664
+#, php-format
 msgid "Update %2$s"
 msgstr ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:2670
 #. translators: %2$s: plugin name in screen reader markup
+#: core/tgmpa/class-tgm-plugin-activation.php:2670
+#, php-format
 msgid "Activate %2$s"
 msgstr ""
 
@@ -1367,29 +1815,31 @@ msgstr ""
 msgid "Plugin activation failed."
 msgstr ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:3567
 #. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: core/tgmpa/class-tgm-plugin-activation.php:3567
+#, php-format
 msgid "Updating Plugin %1$s (%2$d/%3$d)"
 msgstr ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:3570
 #. translators: 1: plugin name, 2: error message.
+#: core/tgmpa/class-tgm-plugin-activation.php:3570
+#, php-format
 msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
 msgstr ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:3572
 #. translators: 1: plugin name.
+#: core/tgmpa/class-tgm-plugin-activation.php:3572
+#, php-format
 msgid "The installation of %1$s failed."
 msgstr ""
 
 #: core/tgmpa/class-tgm-plugin-activation.php:3576
-msgid ""
-"The installation and activation process is starting. This process may take "
-"a while on some hosts, so please be patient."
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
 msgstr ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:3578
 #. translators: 1: plugin name.
+#: core/tgmpa/class-tgm-plugin-activation.php:3578
+#, php-format
 msgid "%1$s installed and activated successfully."
 msgstr ""
 
@@ -1407,19 +1857,19 @@ msgstr ""
 msgid "All installations and activations have been completed."
 msgstr ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:3581
 #. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: core/tgmpa/class-tgm-plugin-activation.php:3581
+#, php-format
 msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
 msgstr ""
 
 #: core/tgmpa/class-tgm-plugin-activation.php:3584
-msgid ""
-"The installation process is starting. This process may take a while on some "
-"hosts, so please be patient."
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
 msgstr ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:3586
 #. translators: 1: plugin name.
+#: core/tgmpa/class-tgm-plugin-activation.php:3586
+#, php-format
 msgid "%1$s installed successfully."
 msgstr ""
 
@@ -1427,104 +1877,19 @@ msgstr ""
 msgid "All installations have been completed."
 msgstr ""
 
-#: core/tgmpa/class-tgm-plugin-activation.php:3589
 #. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: core/tgmpa/class-tgm-plugin-activation.php:3589
+#, php-format
 msgid "Installing Plugin %1$s (%2$d/%3$d)"
-msgstr ""
-
-#: core/tgmpa/tgmpa-magazinenp.php:55
-#. translators: 1: plugin name(s).
-msgid "This theme requires the following plugin: %1$s."
-msgid_plural "This theme requires the following plugins: %1$s."
-msgstr[0] ""
-msgstr[1] ""
-
-#: core/tgmpa/tgmpa-magazinenp.php:61
-#. translators: 1: plugin name(s).
-msgid "This theme recommends the following plugin: %1$s."
-msgid_plural "This theme recommends the following plugins: %1$s."
-msgstr[0] ""
-msgstr[1] ""
-
-#: core/tgmpa/tgmpa-magazinenp.php:67
-#. translators: 1: plugin name(s).
-msgid ""
-"The following plugin needs to be updated to its latest version to ensure "
-"maximum compatibility with this theme: %1$s."
-msgid_plural ""
-"The following plugins need to be updated to their latest version to ensure "
-"maximum compatibility with this theme: %1$s."
-msgstr[0] ""
-msgstr[1] ""
-
-#: core/tgmpa/tgmpa-magazinenp.php:73
-#. translators: 1: plugin name(s).
-msgid "There is an update available for: %1$s."
-msgid_plural "There are updates available for the following plugins: %1$s."
-msgstr[0] ""
-msgstr[1] ""
-
-#: core/tgmpa/tgmpa-magazinenp.php:79
-#. translators: 1: plugin name(s).
-msgid "The following required plugin is currently inactive: %1$s."
-msgid_plural "The following required plugins are currently inactive: %1$s."
-msgstr[0] ""
-msgstr[1] ""
-
-#: core/tgmpa/tgmpa-magazinenp.php:85
-#. translators: 1: plugin name(s).
-msgid "The following recommended plugin is currently inactive: %1$s."
-msgid_plural "The following recommended plugins are currently inactive: %1$s."
-msgstr[0] ""
-msgstr[1] ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:264
-msgid "Browse:"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:266
-msgid "Home"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:267
-msgid "404 Not Found"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:268
-msgid "Archives"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:270
-#. Translators: %s is the search query.
-msgid "Search results for: %s"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:272
-#. Translators: %s is the page number.
-msgid "Page %s"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:274
-#. Translators: %s is the page number.
-msgid "Comment Page %s"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:276
-#. Translators: Minute archive title. %s is the minute time format.
-msgid "Minute %s"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:278
-#. Translators: Weekly archive title. %s is the week date format.
-msgid "Week %s"
 msgstr ""
 
 #: core/widgets/class-magazinenp-widget-base.php:237
 msgid "All Categories"
 msgstr ""
 
-#: core/widgets/class-magazinenp-widget-base.php:257
 #. translators: 1: taxonomy
+#: core/widgets/class-magazinenp-widget-base.php:257
+#, php-format
 msgid "Taxonomy (%s) not found"
 msgstr ""
 
@@ -1619,37 +1984,32 @@ msgstr ""
 msgid "Skip to content"
 msgstr ""
 
-#: searchform.php:10 searchform.php:12 searchform.php:14
-msgid "Search"
-msgstr ""
-
 #: template-parts/content-none.php:14
 msgid "Nothing Found"
 msgstr ""
 
-#: template-parts/content-none.php:24
 #. translators: 1: link to WP admin new post page.
+#: template-parts/content-none.php:24
+#, php-format
 msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
 msgstr ""
 
 #: template-parts/content-none.php:37
-msgid ""
-"Sorry, but nothing matched your search terms. Please try again with some "
-"different keywords."
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
 msgstr ""
 
 #: template-parts/content-none.php:44
-msgid ""
-"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
-"searching can help."
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
 msgstr ""
 
-#: template-parts/content-page.php:39 template-parts/parts/entry-content.php:5
+#: template-parts/content-page.php:39
+#: template-parts/parts/entry-content.php:5
 msgid "Pages: "
 msgstr ""
 
-#: template-parts/content-page.php:53
 #. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content-page.php:53
+#, php-format
 msgid "Edit <span class=\"screen-reader-text\">%s</span>"
 msgstr ""
 
@@ -1681,111 +2041,12 @@ msgstr ""
 msgid "Comments Off"
 msgstr ""
 
-#. Theme URI of the plugin/theme
-msgid "https://mantrabrain.com/themes/magazinenp/"
+#. Template Name of the theme
+#: templates/canvas-template.php:3
+msgid "Page Builder (Canvas)"
 msgstr ""
 
-#. Description of the plugin/theme
-msgid ""
-"MagazineNP is Clean, Elegant, SEO Friendly, Regularly Updated modern "
-"WordPress Magazine Theme.  It can be used for Blog, Magazine, news "
-"publisher, online news, newsportal  or any kind of news publishing & "
-"blogging sites. This is widget based WordPress Theme with clean & elegent "
-"feature slider. This theme is compatible with the WordPress default editor "
-"Gutenberg and most popular WordPress page builder plugin elementor and "
-"ecommerce plugin WooCommerce. It is Right to Left language (RTL) ready "
-"theme. Setting up magazine style home page is really easy on MagazineNP "
-"theme. Some of the other features: #Widget Based Theme #Easy Homepage setup "
-"#Clean Customizer #Live Preview #SEO Ready #RTL Support #WooCommerce "
-"Support #Elementor Compatible #Translation Ready #Fully Responsive "
-"#Extendible with premium plugin etc. For more details go to "
-"https://mantrabrain.com/themes/magazinenp/"
-msgstr ""
-
-#. Author URI of the plugin/theme
-msgid "https://mantrabrain.com"
-msgstr ""
-
-#. Template Name of the plugin/theme
-msgid "Gutentor Page"
-msgstr ""
-
-#: comments.php:41
-#. translators: 1: comment count number, 2: title.
-msgctxt "comments title"
-msgid "%1$s thought on &ldquo;%2$s&rdquo;"
-msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
-msgstr[0] ""
-msgstr[1] ""
-
-#: core/tgmpa/class-tgm-plugin-activation.php:1138
-#: core/tgmpa/class-tgm-plugin-activation.php:3006
-msgctxt "plugin A *and* plugin B"
-msgid "and"
-msgstr ""
-
-#: core/tgmpa/class-tgm-plugin-activation.php:2392
-#. translators: 1: install status, 2: update status
-msgctxt "Install/Update Status"
-msgid "%1$s, %2$s"
-msgstr ""
-
-#: core/tgmpa/class-tgm-plugin-activation.php:2439
-#. translators: 1: number of plugins.
-msgctxt "plugins"
-msgid "All <span class=\"count\">(%s)</span>"
-msgid_plural "All <span class=\"count\">(%s)</span>"
-msgstr[0] ""
-msgstr[1] ""
-
-#: core/tgmpa/class-tgm-plugin-activation.php:2537
-msgctxt "as in: \"version nr unknown\""
-msgid "unknown"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:265
-msgctxt "breadcrumbs aria label"
-msgid "Breadcrumbs"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:738
-msgctxt "minute and hour archives time format"
-msgid "g:i a"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:755
-msgctxt "minute archives time format"
-msgid "i"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:772
-msgctxt "hour archives time format"
-msgid "g a"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:788
-#: core/vendor/breadcrumbs/breadcrumbs.php:817
-#: core/vendor/breadcrumbs/breadcrumbs.php:844
-#: core/vendor/breadcrumbs/breadcrumbs.php:871
-#: core/vendor/breadcrumbs/breadcrumbs.php:1211
-msgctxt "yearly archives date format"
-msgid "Y"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:789
-#: core/vendor/breadcrumbs/breadcrumbs.php:845
-#: core/vendor/breadcrumbs/breadcrumbs.php:1215
-msgctxt "monthly archives date format"
-msgid "F"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:790
-#: core/vendor/breadcrumbs/breadcrumbs.php:1219
-msgctxt "daily archives date format"
-msgid "j"
-msgstr ""
-
-#: core/vendor/breadcrumbs/breadcrumbs.php:818
-msgctxt "weekly archives date format"
-msgid "W"
+#. Template Name of the theme
+#: templates/gutentor-template.php:3
+msgid "Page Builder (Full Width)"
 msgstr ""
