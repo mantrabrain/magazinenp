@@ -4,8 +4,8 @@ Tags: blog, news, two-columns, left-sidebar, right-sidebar, custom-background, c
 Requires at least: 4.7
 Requires PHP: 7.4
 Tested up to: 7.2
-Version: 1.3.0
-Stable tag: 1.3.0
+Version: 1.3.1
+Stable tag: 1.3.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -113,6 +113,9 @@ Source: No source required, this resources were created by me from scratch -> ( 
 License: [GPLv2](https://www.gnu.org/licenses/gpl-2.0.html
 
 == Changelog ==
+= 1.3.1 |  2026/12/18 =
+- Update - Version number raised for the WordPress.org upload. Includes everything listed under 1.3.0.
+
 = 1.3.0 |  2026/12/18 =
 - Update - Roboto is now bundled with the theme instead of loaded from Google's servers (same font files and weights, no request to a third party).
 - New - Block editor styles: posts in the editor use the theme's font, text and link colours.
