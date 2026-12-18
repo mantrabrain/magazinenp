@@ -1,0 +1,45 @@
+/*
+ * MagazineNP block editor styles.
+ * Matches the front end's base typography (assets/css/magazinenp.css) so posts look the same
+ * while editing. Loaded only in the editor through add_editor_style().
+ */
+
+body {
+	color: #555;
+	font: 15px Roboto, sans-serif;
+	line-height: 1.7;
+	word-wrap: break-word;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	color: #333;
+	line-height: 1.3;
+	margin-bottom: 20px;
+}
+
+h1 { font-size: 32px; }
+h2 { font-size: 30px; }
+h3 { font-size: 25px; }
+h4 { font-size: 22px; }
+h5 { font-size: 19px; }
+h6 { font-size: 16px; }
+
+a {
+	color: #1151d3;
+}
+
+blockquote {
+	color: #333;
+	font-size: 19px;
+	font-weight: 700;
+}
+
+::selection {
+	background: #1151d3;
+	color: #fff;
+}

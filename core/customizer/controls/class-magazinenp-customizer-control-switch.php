@@ -80,6 +80,9 @@ class MagazineNP_Customizer_Control_Switch extends WP_Customize_Control
                 <# } #>
             </label>
         </div>
+        <# if ( data.description ) { #>
+        <span class="description customize-control-description">{{{ data.description }}}</span>
+        <# } #>
         <?php
     }
 

@@ -8,6 +8,7 @@ function magazinenp_get_default_options($key = '')
 
 	$defaults['base_sidebar_layout'] = 'right';
 	$defaults['content_layout'] = 'full_width_content_layout';
+	$defaults['refined_styles'] = false; // Switched on at first activation (see MagazineNP_Refined_Styles).
 
 	// Breadccrumbs
 	$defaults['show_breadcrumb'] = true;

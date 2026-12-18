@@ -54,3 +54,26 @@ $wp_customize->add_control(new MagazineNP_Customizer_Control_Buttonset(
         )
     )
 );
+
+
+// Refined styles (on for new installs, off for sites updated from an earlier version).
+$wp_customize->add_setting(magazinenp_get_customizer_id('refined_styles'),
+    array(
+        'default' => $default['refined_styles'],
+        'sanitize_callback' => 'magazinenp_sanitize_checkbox',
+    )
+);
+
+$wp_customize->add_control(
+    new MagazineNP_Customizer_Control_Switch(
+        $wp_customize,
+        magazinenp_get_customizer_id('refined_styles'),
+        array(
+            'label' => esc_html__('Refined styles', 'magazinenp'),
+            'description' => esc_html__('Block widget titles in the theme style, a theme-coloured search button, and a tidier news ticker on phones.', 'magazinenp'),
+            'section' => 'magazinenp_theme_base_layouts',
+            'priority' => 90,
+        )
+    )
+);
+

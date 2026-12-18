@@ -14,7 +14,9 @@ class MagazineNP_Assets
 		wp_enqueue_style('bootstrap-style', get_template_directory_uri() . '/assets/vendor/bootstrap/css/bootstrap.min.css', array(), '5.3.2');
 		wp_enqueue_style('font-awesome-style', get_template_directory_uri() . '/assets/vendor/font-awesome/css/font-awesome.css');
 
-		wp_register_style('magazinenp-google-fonts', '//fonts.googleapis.com/css?family=Roboto:100,300,300i,400,400i,500,500i,700,700i');
+		// Roboto is bundled locally, so no visitor data is sent to Google. The handle name is
+		// unchanged so child themes that dequeue 'magazinenp-google-fonts' keep working.
+		wp_register_style('magazinenp-google-fonts', get_template_directory_uri() . '/assets/fonts/roboto.css', array(), MAGAZINENP_THEME_VERSION);
 		wp_enqueue_style('magazinenp-google-fonts');
 
 		wp_enqueue_script('bootstrap-script', get_template_directory_uri() . '/assets/vendor/bootstrap/js/bootstrap.min.js', array('jquery'), '5.3.2', true);

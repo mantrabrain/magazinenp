@@ -151,6 +151,8 @@ final class MagazineNP_Core
 		 * Implement the Custom Header feature.
 		 */
 		require MAGAZINENP_THEME_DIR . '/core/class-magazinenp-assets.php';
+		require MAGAZINENP_THEME_DIR . '/core/class-magazinenp-block-editor.php';
+		require MAGAZINENP_THEME_DIR . '/core/class-magazinenp-refined-styles.php';
 
 		require MAGAZINENP_THEME_DIR . '/core/class-magazinenp-template-helper.php';
 		require MAGAZINENP_THEME_DIR . '/core/class-magazinenp-loops.php';

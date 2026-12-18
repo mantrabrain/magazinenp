@@ -1,0 +1,352 @@
+/**
+ * MagazineNP block styles. Every rule is scoped to an "is-style-mnp-*" class, so these
+ * styles only affect blocks where the style was chosen in the editor.
+ */
+
+/* Heading: Section title (left bar) */
+.is-style-mnp-section-title {
+	font-size: 20px;
+	font-weight: 700;
+	border-left: 4px solid var(--wp--preset--color--mnp-primary, #1151d3);
+	padding-left: 10px;
+	margin-bottom: 15px;
+}
+
+/* Heading: Section title with line */
+.is-style-mnp-section-line {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+	font-size: 20px;
+	font-weight: 700;
+	margin-bottom: 15px;
+}
+
+.is-style-mnp-section-line::after {
+	content: "";
+	flex: 1;
+	height: 2px;
+	background: var(--wp--preset--color--mnp-primary, #1151d3);
+}
+
+/* Heading: Section title on a solid tab */
+.is-style-mnp-section-tab {
+	display: inline-block;
+	font-size: 16px;
+	font-weight: 500;
+	line-height: 1.4;
+	text-transform: uppercase;
+	color: #fff;
+	background: var(--wp--preset--color--mnp-primary, #1151d3);
+	padding: 4px 12px;
+	margin-bottom: 15px;
+}
+
+/* Categories / tags: badges */
+.wp-block-post-terms.is-style-mnp-badge {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin-bottom: 6px;
+}
+
+.wp-block-post-terms.is-style-mnp-badge a {
+	display: inline-block;
+	background: var(--wp--preset--color--mnp-primary, #1151d3);
+	color: #fff;
+	font-size: 11px;
+	font-weight: 500;
+	line-height: 1.6;
+	padding: 1px 6px;
+	text-transform: uppercase;
+	text-decoration: none;
+}
+
+.wp-block-post-terms.is-style-mnp-badge a:hover,
+.wp-block-post-terms.is-style-mnp-badge a:focus {
+	background: var(--wp--preset--color--mnp-navy, #202f5b);
+	color: #fff;
+}
+
+.wp-block-post-terms.is-style-mnp-badge .wp-block-post-terms__separator {
+	display: none;
+}
+
+/*
+ * Group: card / overlay card.
+ * Classic themes wrap a Group's blocks in .wp-block-group__inner-container,
+ * so every rule targets both "> block" and "> inner-container > block".
+ */
+.wp-block-group.is-style-mnp-card {
+	background: #fff;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+	overflow: hidden;
+}
+
+.wp-block-group.is-style-mnp-card > :not(.wp-block-post-featured-image):not(.wp-block-group__inner-container),
+.wp-block-group.is-style-mnp-card > .wp-block-group__inner-container > :not(.wp-block-post-featured-image) {
+	margin-left: 15px;
+	margin-right: 15px;
+}
+
+.wp-block-group.is-style-mnp-card > :last-child:not(.wp-block-group__inner-container),
+.wp-block-group.is-style-mnp-card > .wp-block-group__inner-container > :last-child {
+	margin-bottom: 15px;
+}
+
+.wp-block-group.is-style-mnp-card .wp-block-post-featured-image {
+	margin-top: 0;
+}
+
+/* Group: image with text over it */
+.wp-block-group.is-style-mnp-overlay-card {
+	position: relative;
+	overflow: hidden;
+	color: #fff;
+}
+
+.wp-block-group.is-style-mnp-overlay-card > .wp-block-group__inner-container {
+	position: static;
+}
+
+.wp-block-group.is-style-mnp-overlay-card .wp-block-post-featured-image {
+	margin: 0;
+}
+
+.wp-block-group.is-style-mnp-overlay-card .wp-block-post-featured-image img {
+	width: 100%;
+	display: block;
+	transition: transform 0.4s ease;
+}
+
+.wp-block-group.is-style-mnp-overlay-card:hover .wp-block-post-featured-image img {
+	transform: scale(1.04);
+}
+
+.wp-block-group.is-style-mnp-overlay-card > :not(.wp-block-post-featured-image):not(.wp-block-group__inner-container),
+.wp-block-group.is-style-mnp-overlay-card > .wp-block-group__inner-container > :not(.wp-block-post-featured-image) {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	margin: 0;
+	padding: 40px 16px 16px;
+	background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.85));
+}
+
+.wp-block-group.is-style-mnp-overlay-card a,
+.wp-block-group.is-style-mnp-overlay-card .wp-block-post-title,
+.wp-block-group.is-style-mnp-overlay-card .wp-block-post-date {
+	color: #fff;
+}
+
+.wp-block-group.is-style-mnp-overlay-card .wp-block-post-terms.is-style-mnp-badge a {
+	color: #fff;
+}
+
+/* Post template: numbered list */
+.wp-block-post-template.is-style-mnp-numbered {
+	counter-reset: mnp-number;
+}
+
+.wp-block-post-template.is-style-mnp-numbered > li {
+	counter-increment: mnp-number;
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	column-gap: 14px;
+	align-items: start;
+}
+
+.wp-block-post-template.is-style-mnp-numbered > li > * {
+	grid-column: 2;
+}
+
+.wp-block-post-template.is-style-mnp-numbered > li::before {
+	content: counter(mnp-number);
+	grid-column: 1;
+	grid-row: 1 / span 4;
+	min-width: 1.3em;
+	font-size: 28px;
+	font-weight: 700;
+	line-height: 1;
+	color: var(--wp--preset--color--mnp-primary, #1151d3);
+}
+
+/* Post template: lines between posts */
+.wp-block-post-template.is-style-mnp-divided > li {
+	padding-bottom: 14px;
+	margin-bottom: 14px;
+	border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.wp-block-post-template.is-style-mnp-divided > li:last-child {
+	border-bottom: 0;
+	margin-bottom: 0;
+	padding-bottom: 0;
+}
+
+/* Featured image: zoom on hover */
+.wp-block-post-featured-image.is-style-mnp-zoom {
+	overflow: hidden;
+}
+
+.wp-block-post-featured-image.is-style-mnp-zoom img {
+	transition: transform 0.4s ease;
+}
+
+.wp-block-post-featured-image.is-style-mnp-zoom:hover img {
+	transform: scale(1.05);
+}
+
+/* Pattern helpers */
+.mnp-pattern-ad {
+	border: 1px dashed rgba(0, 0, 0, 0.25);
+	text-align: center;
+}
+
+.mnp-pattern-breaking .wp-block-post-title {
+	margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wp-block-group.is-style-mnp-overlay-card .wp-block-post-featured-image img,
+	.wp-block-post-featured-image.is-style-mnp-zoom img {
+		transition: none;
+	}
+}
+
+/*
+ * Patterns (.mnp-pattern). These rules only apply inside the theme's patterns,
+ * so Query Loops and Columns that users built before are unchanged.
+ */
+
+/* Query Loop items carry the "post" class, which the theme styles as a white box. */
+.mnp-pattern .wp-block-post-template > li.wp-block-post {
+	background: none;
+	box-shadow: none;
+}
+
+.mnp-pattern .wp-block-post-template:not(.is-style-mnp-divided) > li.wp-block-post {
+	padding: 0;
+	margin: 0;
+}
+
+.mnp-pattern .wp-block-post-template.is-style-mnp-divided > li.wp-block-post {
+	padding-left: 0;
+	padding-right: 0;
+	padding-top: 0;
+}
+
+/* Thumbnail rows: the image keeps its set width. */
+.mnp-pattern .is-layout-flex > .wp-block-post-featured-image {
+	flex-shrink: 0;
+}
+
+.mnp-pattern .wp-block-post-template > li > .is-layout-flex {
+	gap: 14px;
+}
+
+.mnp-pattern .wp-block-post-template.is-layout-flow:not(.is-style-mnp-divided) > li.wp-block-post + li.wp-block-post {
+	margin-top: 20px;
+}
+
+/* Text colour picked on a pattern (dark and newsletter sections) wins over the theme's heading colour. */
+/* Post titles in patterns read as headings (like the theme's own post titles);
+   on hover they take the link colour. */
+.mnp-pattern .wp-block-post-title a:not(:hover):not(:focus) {
+	color: inherit;
+}
+
+.mnp-pattern.has-text-color :is(h1, h2, h3, h4, h5, h6),
+.mnp-pattern.has-text-color .wp-block-post-title a,
+.mnp-pattern.has-text-color .wp-block-post-date {
+	color: inherit;
+}
+
+/*
+ * A pattern placed straight in a full-width page lines up with the theme's
+ * .container: same widths, same side padding. Backgrounds still run edge to edge.
+ */
+.site > .mnp-pattern,
+.mnp-canvas-content > .mnp-pattern {
+	--mnp-pattern-max: 1340px;
+	--mnp-pattern-gutter: 30px;
+}
+
+@media (min-width: 1600px) {
+	.site > .mnp-pattern,
+	.mnp-canvas-content > .mnp-pattern {
+		--mnp-pattern-max: 1540px;
+	}
+}
+
+@media (min-width: 1800px) {
+	.site > .mnp-pattern,
+	.mnp-canvas-content > .mnp-pattern {
+		--mnp-pattern-max: 1740px;
+	}
+}
+
+@media (max-width: 991.5px) {
+	.site > .mnp-pattern,
+	.mnp-canvas-content > .mnp-pattern {
+		--mnp-pattern-gutter: 20px;
+	}
+}
+
+@media (max-width: 575px) {
+	.site > .mnp-pattern,
+	.mnp-canvas-content > .mnp-pattern {
+		--mnp-pattern-gutter: 15px;
+	}
+}
+
+.site > .mnp-pattern:not(.mnp-pattern-ad) > .wp-block-group__inner-container,
+.mnp-canvas-content > .mnp-pattern:not(.mnp-pattern-ad) > .wp-block-group__inner-container {
+	max-width: var(--mnp-pattern-max);
+	margin-left: auto;
+	margin-right: auto;
+	padding-left: var(--mnp-pattern-gutter);
+	padding-right: var(--mnp-pattern-gutter);
+	box-sizing: border-box;
+}
+
+/* Boxed patterns (ad banner, breaking bar) have no inner wrapper: box the pattern itself. */
+.site > .mnp-pattern-ad,
+.site > .mnp-pattern-breaking,
+.mnp-canvas-content > .mnp-pattern-ad,
+.mnp-canvas-content > .mnp-pattern-breaking {
+	margin-left: max(var(--mnp-pattern-gutter), calc((100% - var(--mnp-pattern-max)) / 2 + var(--mnp-pattern-gutter)));
+	margin-right: max(var(--mnp-pattern-gutter), calc((100% - var(--mnp-pattern-max)) / 2 + var(--mnp-pattern-gutter)));
+}
+
+/* Query pagination in patterns: the same boxes as the theme's own pagination. */
+.mnp-pattern .wp-block-query-pagination {
+	justify-content: center;
+	gap: 2px;
+	margin-top: 24px;
+}
+
+.mnp-pattern .wp-block-query-pagination-numbers {
+	display: flex;
+	gap: 2px;
+}
+
+.mnp-pattern .wp-block-query-pagination .page-numbers,
+.mnp-pattern .wp-block-query-pagination-previous,
+.mnp-pattern .wp-block-query-pagination-next {
+	display: inline-block;
+	margin: 0;
+	padding: 10px 20px;
+	color: #333;
+	background-color: #fff;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, .1);
+	text-decoration: none;
+}
+
+.mnp-pattern .wp-block-query-pagination .page-numbers.current,
+.mnp-pattern .wp-block-query-pagination a:hover,
+.mnp-pattern .wp-block-query-pagination a:focus {
+	color: #fff;
+	background-color: #1151d3;
+}

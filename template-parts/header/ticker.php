@@ -38,7 +38,7 @@ $magazinenp_ticker_data = new WP_Query($magazinenp_ticker_args); ?>
 								while ($magazinenp_ticker_data->have_posts()) {
 									$magazinenp_ticker_data->the_post();
 									$thumbnail = get_the_post_thumbnail_url();
-									$thumb = '<span class="ticker-image ' . esc_attr($thumbnail_type) . '" style="background-image: url(\'' . $thumbnail . '\');"></span><span class="news-ticker-title">';
+									$thumb = '<span class="ticker-image ' . esc_attr($thumbnail_type) . '" style="background-image: url(\'' . esc_url($thumbnail) . '\');"></span><span class="news-ticker-title">';
 									if ($thumbnail_type == 'none') {
 										$thumb = '';
 									}

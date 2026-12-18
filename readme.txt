@@ -4,8 +4,8 @@ Tags: blog, news, two-columns, left-sidebar, right-sidebar, custom-background, c
 Requires at least: 4.7
 Requires PHP: 7.4
 Tested up to: 7.2
-Version: 1.2.13
-Stable tag: 1.2.13
+Version: 1.3.0
+Stable tag: 1.3.0
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -35,9 +35,9 @@ Normalize, (C) 2012-2015 Nicolas Gallagher and Jonathan Neal
 Source: normalize.css http://necolas.github.io/normalize.css/
 License: [MIT](http://opensource.org/licenses/MIT)
 
-Google Fonts, (c) 2019 Fonts Creators & Google
-Source: https://fonts.google.com/
-License: SIL Open Font License, 1.1 - scripts.sil.org/OFL
+Roboto font (bundled in assets/fonts), Copyright 2011 Google LLC
+Source: https://fonts.google.com/specimen/Roboto
+License: SIL Open Font License, 1.1 - https://openfontlicense.org
 
 Font Awesome, (C) Dave Gandy
 Source: http://fontawesome.io/
@@ -113,6 +113,25 @@ Source: No source required, this resources were created by me from scratch -> ( 
 License: [GPLv2](https://www.gnu.org/licenses/gpl-2.0.html
 
 == Changelog ==
+= 1.3.0 |  2026/12/18 =
+- Update - Roboto is now bundled with the theme instead of loaded from Google's servers (same font files and weights, no request to a third party).
+- New - Block editor styles: posts in the editor use the theme's font, text and link colours.
+- New - MagazineNP colours added to the block editor palette; WordPress's own colours stay available.
+- Update - The "Gutentor Template" page template is now called "Page Builder (Full Width)" and works with any page builder. Pages already using it are unchanged.
+- Update - The Pro notice in the dashboard is shown only to administrators, uses the standard WordPress notice style, and stays dismissed once dismissed.
+- New - 19 block patterns built from core blocks only (Appearance → Editor or the "+" inserter → Patterns → MagazineNP): hero grid, news grids, overlay grid, featured + list, post lists, numbered "most read" list, category row, cards, dark section, breaking bar, newsletter, ad banner, archive grid, three ready-made homepages, and a header and footer.
+- New - Block styles for core blocks: section-title headings (bar, line, tab), category badges, card and overlay-card groups, numbered and divided post lists, image zoom on hover.
+- New - "Page Builder (Canvas)" page template: a blank page with no header or footer, for full designs made in the block editor, Elementor or another builder.
+- New - Elementor Pro Theme Builder support: header, footer, single and archive templates made in Elementor Pro replace the theme's own.
+- New - Header and footer template parts can be edited in the Site Editor (Appearance → Editor). The theme keeps its classic header and footer until a template part is saved there.
+- Fix - The "Skip to content" link now has a target on pages that use the Full Width page template.
+- Update - Appearance → MagazineNP Options: new "Build with blocks and page builders" box (patterns, page templates, Site Editor header and footer, Elementor), an up-to-date Pro feature list, and a readable "Active" label when Pro is installed.
+- New - "Refined styles" option (Customize → Theme Options → Layouts): headings at the top of block-based widgets get the theme's widget title style, the search block button uses the theme colour, and the News Flash label sits beside the ticker on phones. On for new installs; sites updating from an earlier version keep their current look until it is switched on.
+- Fix - Posts with no author (for example imported posts) no longer show an empty "by" line or an empty author box. The author box shows the author's website link only when one is set.
+- Fix - News ticker thumbnail URLs are escaped.
+- Fix - The sticky header and sticky sidebar now start on every page load. Before, they could fail to start when the page finished loading before the theme's script ran.
+- Update - Block patterns: post titles use the heading colour (link colour on hover), and the "Post grid with pagination" pattern now lines up like the other patterns, with page numbers styled like the theme's pagination.
+
 = 1.2.13 |  2026/12/18 =
 - Security - Removed an unused theme-settings copy handler that let any logged-in user overwrite theme_mods options without a capability or nonce check. Thanks to Tran Do Duy Quang for the responsible disclosure.
 - Update - Compatibility with PHP 8.5 and 8.6: replaced the deprecated (boolean) cast with (bool).

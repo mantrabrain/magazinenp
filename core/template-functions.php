@@ -104,7 +104,7 @@ if (!function_exists('magazinenp_author_box')):
 		$author_avatar = get_avatar($author_id, '125');
 		$author_nickname = get_the_author_meta('display_name');
 		$show_author_box = (bool)magazinenp_get_option('show_author_box');
-		if (!$show_author_box) {
+		if (!$show_author_box || '' === trim((string) $author_nickname)) {
 			return;
 		}
 		?>
@@ -117,9 +117,11 @@ if (!function_exists('magazinenp_author_box')):
 				<a class="author-title"
 				   href="<?php echo esc_url(get_author_posts_url(get_the_author_meta('ID'))); ?>">
 					<?php echo esc_html($author_nickname); ?></a>
-				<div class="author-description"><p><?php echo get_the_author_meta('description'); ?></p></div>
+				<div class="author-description"><p><?php echo wp_kses_post(get_the_author_meta('description')); ?></p></div>
+				<?php if (get_the_author_meta('user_url')) { ?>
 				<a href="<?php echo esc_url(get_the_author_meta('user_url')); ?>"
-				   target="_blank"><?php echo esc_url(get_the_author_meta('user_url')); ?></a>
+				   target="_blank" rel="noopener"><?php echo esc_url(get_the_author_meta('user_url')); ?></a>
+				<?php } ?>
 			</div><!-- .author-desc-wrapper-->
 		</div><!--magazinenp-author-wrapper-->
 		<?php

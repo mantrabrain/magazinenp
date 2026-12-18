@@ -39,7 +39,8 @@ class MagazineNP_About
 
 			add_action('magazinenp_about_menu_tabs', array(self::$_instance, 'menu_tabs'), 5);
 			add_action('magazinenp_about_main', array(self::$_instance, 'box_links'), 15);
-			add_action('magazinenp_about_main', array(self::$_instance, 'premium_features'), 16);
+			add_action('magazinenp_about_main', array(self::$_instance, 'box_build'), 16);
+			add_action('magazinenp_about_main', array(self::$_instance, 'premium_features'), 17);
 
 			add_action('magazinenp_about_sidebar', array(self::$_instance, 'box_plugins'), 10);
 			add_action('magazinenp_about_sidebar', array(self::$_instance, 'box_community'), 25);
@@ -486,6 +487,60 @@ class MagazineNP_About
 	}
 
 	/**
+	 * Block patterns, page templates and template parts: where to find them.
+	 */
+	function box_build()
+	{
+		$wp_version = get_bloginfo('version');
+		$items      = array();
+		if (version_compare($wp_version, '6.3', '>=')) {
+			$items[] = array(
+				'name' => esc_html__('Block patterns', 'magazinenp'),
+				'desc' => esc_html__('Ready-made sections and three full homepages. In the block editor, click + and open Patterns, then MagazineNP.', 'magazinenp'),
+				'url'  => admin_url('post-new.php?post_type=page'),
+				'link' => esc_html__('New page', 'magazinenp'),
+			);
+		}
+		$items[] = array(
+			'name' => esc_html__('Page templates', 'magazinenp'),
+			'desc' => esc_html__('"Page Builder (Full Width)" shows only the content between the header and footer. "Page Builder (Canvas)" is a blank page with no header or footer. Pick one under Page → Template.', 'magazinenp'),
+		);
+		if (version_compare($wp_version, '6.3', '>=') && current_theme_supports('block-template-parts')) {
+			$items[] = array(
+				'name' => esc_html__('Header and footer in the Site Editor', 'magazinenp'),
+				'desc' => esc_html__('Optional. The theme keeps its own header and footer until you save one in the Site Editor.', 'magazinenp'),
+				'url'  => admin_url('site-editor.php?postType=wp_template_part'),
+				'link' => esc_html__('Open the Site Editor', 'magazinenp'),
+			);
+		}
+		$items[] = array(
+			'name' => esc_html__('Elementor', 'magazinenp'),
+			'desc' => esc_html__('Works with Elementor pages. Header, footer, single and archive templates from the Elementor Pro Theme Builder replace the theme\'s own.', 'magazinenp'),
+		);
+		$items = apply_filters('magazinenp_about_build_items', $items);
+		?>
+		<div class="mb-about-box">
+			<div class="mb-about-box-top">
+				<span class="dashicons dashicons-layout"></span>
+				<?php esc_html_e('Build with blocks and page builders', 'magazinenp'); ?></div>
+			<div class="mb-about-box-content mb-about-modules">
+				<?php foreach ($items as $item) { ?>
+					<div class="mb-about-module-item">
+						<div class="mb-about-module-info">
+							<div class="mb-about-module-name"><?php echo esc_html($item['name']); ?></div>
+							<div class="mb-about-module-desc"><?php echo esc_html($item['desc']); ?></div>
+							<?php if (!empty($item['url'])) { ?>
+								<a class="mb-about-module-link" href="<?php echo esc_url($item['url']); ?>"><?php echo esc_html($item['link']); ?> &rarr;</a>
+							<?php } ?>
+						</div>
+					</div>
+				<?php } ?>
+			</div>
+		</div>
+		<?php
+	}
+
+	/**
 	 * Display community info
 	 */
 	function box_community()
@@ -676,6 +731,21 @@ class MagazineNP_About
 		$modules = array(
 
 			array(
+				'name' => esc_html__('14 magazine modules', 'magazinenp'),
+				'desc' => esc_html__('Post grids and lists, hero, mosaic, slider, news ticker, breaking news, category tabs and boxes, trending, video gallery, authors, ads and newsletter. Each works as a block, in Elementor and as a shortcode.', 'magazinenp'),
+				'url' => '',
+			),
+			array(
+				'name' => esc_html__('Dark mode, reading progress and view counts', 'magazinenp'),
+				'desc' => esc_html__('A dark mode switch for visitors, a reading progress bar, and "most viewed" posts.', 'magazinenp'),
+				'url' => '',
+			),
+			array(
+				'name' => esc_html__('Ad slots and sponsored posts', 'magazinenp'),
+				'desc' => esc_html__('Ads in the header, inside articles and above the footer; a sponsored label and rel="sponsored" links.', 'magazinenp'),
+				'url' => '',
+			),
+			array(
 				'name' => esc_html__('Advanced Typography Customization', 'magazinenp'),
 				'desc' => esc_html__('Gives you creative control on typography for whole website.', 'magazinenp'),
 				'url' => '',
@@ -739,13 +809,18 @@ class MagazineNP_About
 						<?php _e('Upgrade Now &rarr;', 'magazinenp'); ?>
 					</a>
 				<?php } else { ?>
-					<a style="color:lime;text-decoration:none;" class="mb-about-upgrade" target="_blank"
-					   href="https://mantrabrain.com/themes/magazinenp-pro/?ref=themepanel-magazinenppro-activated">
-						<?php _e('Thank you for using MagazineNP Pro', 'magazinenp'); ?>
-					</a>
+					<span class="mb-about-upgrade mb-about-pro-active"><?php esc_html_e('Active', 'magazinenp'); ?></span>
 				<?php } ?>
 			</div>
 			<div class="mb-about-box-content mb-about-modules">
+				<?php if (class_exists('MagazineNP_Pro') && class_exists('MagazineNP_Pro_Features')) { ?>
+					<div class="mb-about-module-item mb-about-pro-links">
+						<div class="mb-about-module-info">
+							<div class="mb-about-module-desc"><?php esc_html_e('Thank you for using MagazineNP Pro. Switch on its site features in the Customizer; find the modules in the block inserter (also in block-based widget areas) and in the Elementor panel.', 'magazinenp'); ?></div>
+							<a class="mb-about-module-link" href="<?php echo esc_url(add_query_arg(array('autofocus' => array('panel' => 'magazinenp_pro_features')), admin_url('customize.php'))); ?>"><?php esc_html_e('Pro features in the Customizer', 'magazinenp'); ?> &rarr;</a>
+						</div>
+					</div>
+				<?php } ?>
 				<?php foreach ($modules as $m) { ?>
 					<div
 						class="mb-about-module-item <?php echo isset($m['sub']) && $m['sub'] ? 'mb-about-sub-module' : ''; ?>">

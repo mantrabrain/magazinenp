@@ -50,6 +50,8 @@ class MagazineNP_Compatibility
 	public function includes()
 	{
 		require_once MAGAZINENP_THEME_DIR . '/core/compatibility/class-magazinenp-woocommerce.php';
+		require_once MAGAZINENP_THEME_DIR . '/core/compatibility/class-magazinenp-elementor.php';
+		require_once MAGAZINENP_THEME_DIR . '/core/compatibility/class-magazinenp-template-parts.php';
 
 
 	}

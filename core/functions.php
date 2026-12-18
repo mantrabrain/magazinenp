@@ -381,9 +381,14 @@ if (!function_exists('magazinenp_posted_on')) :
 		}
 		$posted_on .= '><i class="mnp-icon fa fa-clock"></i>' . esc_html($time_string) . '</a> ';
 
-		$byline = '<a href="' . esc_url(get_author_posts_url(get_the_author_meta('ID'))) . '"><i class="mnp-icon fa fa-user-circle"></i>' . esc_html(get_the_author()) . '</a> ';
+		$author_name = (string) get_the_author();
+		$byline      = '<a href="' . esc_url(get_author_posts_url(get_the_author_meta('ID'))) . '"><i class="mnp-icon fa fa-user-circle"></i>' . esc_html($author_name) . '</a> ';
 
-		echo '<div class="' . esc_attr($mnp_date_class) . '">' . $posted_on . '</div> <div class="by-author vcard author">' . $byline . '</div>'; // WPCS: XSS OK.
+		echo '<div class="' . esc_attr($mnp_date_class) . '">' . $posted_on . '</div>'; // WPCS: XSS OK.
+		// No author name (an imported post, a deleted user): leave out the empty author link.
+		if ('' !== trim($author_name)) {
+			echo ' <div class="by-author vcard author">' . $byline . '</div>'; // WPCS: XSS OK.
+		}
 
 	}
 endif;

@@ -26,6 +26,10 @@
 
 <div id="page" class="site">
 	<a class="skip-link screen-reader-text" href="#content"><?php esc_html_e('Skip to content', 'magazinenp'); ?></a>
+	<?php
+	// Elementor Pro Theme Builder header, or a header made in the Site Editor, replaces the theme header.
+	if (!magazinenp_elementor_location('header') && !magazinenp_block_template_part('header')) :
+	?>
 	<header id="masthead" class="site-header">
 		<?php
 		$header_ordering = magazinenp_header_ordering('header_ordering');
@@ -70,4 +74,5 @@
 		?>
 
 	</header>
+	<?php endif; ?>
 

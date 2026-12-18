@@ -47,6 +47,10 @@ class MagazineNP_Footer_Hooks
 
 	public function footer()
 	{
+		// Elementor Pro Theme Builder footer, or a footer made in the Site Editor, replaces the theme footer.
+		if (magazinenp_elementor_location('footer') || magazinenp_block_template_part('footer')) {
+			return;
+		}
 		get_template_part('template-parts/footer/footer');
 
 	}

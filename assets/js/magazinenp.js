@@ -1,6 +1,16 @@
 jQuery(function ($) {
 	var magazineNPLastFocusableEl;
 
+	// Run after the window has loaded, also when it already has: with jQuery 3 this ready
+	// handler can run after the load event, and $(window).load() would then never fire.
+	function magazineNPOnLoad(callback) {
+		if (document.readyState === 'complete') {
+			callback();
+		} else {
+			$(window).on('load', callback);
+		}
+	}
+
 	var magazineNPJs = {
 
 		init: function () {
@@ -204,7 +214,7 @@ jQuery(function ($) {
 		},
 		initSticky: function () {
 
-			$(window).load(function () {
+			magazineNPOnLoad(function () {
 				if ($('.sticky-sidebar').length < 1) {
 					return;
 				}
@@ -234,7 +244,7 @@ jQuery(function ($) {
 			});
 		},
 		initStickyMenu: function () {
-			$(window).load(function () {
+			magazineNPOnLoad(function () {
 
 				var wpAdminBar = jQuery('#wpadminbar');
 				if (wpAdminBar.length) {
